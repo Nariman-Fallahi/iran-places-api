@@ -10,36 +10,36 @@
 
 ### استان‌ها
 
-- **GET** `/api/provinces`  
+- **GET** `/provinces`  
   دریافت لیست تمام استان‌ها
 
-- **GET** `/api/provinces/id/{id}`  
+- **GET** `/provinces/id/{id}`  
   دریافت استان بر اساس آیدی
 
-- **GET** `/api/provinces/name/{name}`  
+- **GET** `/provinces/name/{name}`  
   دریافت استان بر اساس نام
 
-- **GET** `/api/provinces/id/{id}/cities`  
+- **GET** `/provinces/id/{id}/cities`  
   دریافت تمام شهرهای یک استان (با آیدی)
 
-- **GET** `/api/provinces/name/{name}/cities`  
+- **GET** `/provinces/name/{name}/cities`  
   دریافت تمام شهرهای یک استان (با نام)
 
 ### شهرها
 
-- **GET** `/api/cities`  
+- **GET** `/cities`  
   دریافت لیست تمام شهرها
 
-- **GET** `/api/cities/id/{id}`  
+- **GET** `/cities/id/{id}`  
   دریافت شهر بر اساس آیدی
 
-- **GET** `/api/cities/name/{name}`  
+- **GET** `/cities/name/{name}`  
   دریافت شهر بر اساس نام
 
-- **GET** `/api/cities/id/{id}/province`  
+- **GET** `/cities/id/{id}/province`  
   دریافت استان مربوط به یک شهر (با آیدی شهر)
 
-- **GET** `/api/cities/name/{name}/province`  
+- **GET** `/cities/name/{name}/province`  
   دریافت استان مربوط به یک شهر (با نام شهر)
 
 ---
@@ -49,13 +49,13 @@
 ### دریافت لیست استان‌ها
 
 ```bash
-curl https://iran-places-api.onrender.com/api/provinces
+curl https://iran-places-api.onrender.com/provinces
 ```
 
 ### دریافت اطلاعات یک شهر
 
 ```bash
-curl https://iran-places-api.onrender.com/api/cities/name/تهران
+curl https://iran-places-api.onrender.com/cities/name/تهران
 ```
 
 ---
